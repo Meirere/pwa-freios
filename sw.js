@@ -1,4 +1,4 @@
-const CACHE_NAME = 'freios-ctp-cache-v11';
+const CACHE_NAME = 'freios-ctp-cache-v12';
 
 const urlsToCache = [
   './',
